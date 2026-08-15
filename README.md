@@ -1,4 +1,6 @@
-[![Build Status](https://travis-ci.org/blcsntb/mac-setup.svg?branch=master)](https://travis-ci.org/blcsntb/mac-setup)
+
+
+[![Build Status](https://travis-ci.org/binhapp/mac-setup.svg?branch=master)](https://travis-ci.org/binhapp/mac-setup)
 
 ![](./iterm2.png)
 
